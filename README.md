@@ -27,19 +27,21 @@
 
 ## GitHub
 
-Репозиторий: https://github.com/Dimonsandr/-
+Репозиторий: https://github.com/Dimonsandr/smeta-za-5-minut
 
 Файлы и последовательность шагов опубликованы через подключение GitHub. Поэтому SHA коммитов на GitHub отличаются от исходных локальных SHA. Исходная история сохранена в archive/smeta-history.bundle.
 
 Чтобы продолжить работу с опубликованной веткой, клонируйте репозиторий в новую папку:
 
-    git clone https://github.com/Dimonsandr/-.git smeta-github
+    git clone https://github.com/Dimonsandr/smeta-za-5-minut.git smeta-github
 
 Для восстановления именно исходной локальной истории из архива:
 
     git clone archive/smeta-history.bundle smeta-original
 
-GitHub Pages пока не включён. Бонус из урока: Settings → Pages → Deploy from a branch → main → / (root) → Save. Дождитесь адреса, который покажет GitHub.
+Сайт приложения: https://dimonsandr.github.io/smeta-za-5-minut/
+
+Репозиторий переименован из `-` в `smeta-za-5-minut` по замечанию о понятном имени. Файлы и история сохранены.
 
 ## Материалы сдачи
 
